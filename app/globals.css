@@ -2,13 +2,13 @@
 
 /* iOS paints the safe areas beside the status pill with the html background */
 html {
-  background: #0b1120;
+  background: #0a0a1a;
 }
 
 body {
   margin: 0;
   font-family: system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
-  background: #0b1120;
+  background: #0a0a1a;
   color: #fff;
 }

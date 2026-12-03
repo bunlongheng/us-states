@@ -9,7 +9,7 @@ const url = "https://us-states-bheng.vercel.app";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0b1120",
+  themeColor: "#0a0a1a",
 };
 
 export const metadata: Metadata = {
